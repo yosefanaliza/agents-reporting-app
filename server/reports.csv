@@ -1,0 +1,3 @@
+category,urgency,message
+alert,high,Enemy movement near facility
+logistics,medium,Need supply update
