@@ -1,8 +1,9 @@
 import * as userDal from "../data-access/user.dal.js";
 import { atbashCipher } from "../utils/atbash.js";
 import jwt from "jsonwebtoken";
+import 'dotenv/config';
 
-const JWT_SECRET = process.env.JWT_SECRET || "agent-reporting-secret-key-2024";
+const JWT_SECRET = process.env.JWT_SECRET as string;
 
 export interface TokenPayload {
   userId: string;
